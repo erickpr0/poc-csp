@@ -1,13 +1,19 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="utf-8">
-  <title>PocCsp</title>
+  <title>POC CSP Nonce</title>
   <base href="/">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <style nonce="">
+    body { background-color: #f0f0f0; border: 5px solid green; }
+  </style>
 </head>
 <body>
-  <app-root></app-root>
+  <app-root ngCspNonce=""></app-root>
+
+  <script nonce="">
+    console.log("¡Éxito! Nonce detectado:", "");
+  </script>
 </body>
 </html>
